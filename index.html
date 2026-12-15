@@ -6,57 +6,60 @@
 <title>Duong Quang Hung · Reliable .NET backends</title>
 <meta name="description" content="Senior .NET backend engineer. Event-driven systems, Kafka, outbox, idempotency, AWS. Part-time, in your afternoons (CET).">
 <style>
-:root { --ink:#1b1f24; --muted:#5b6470; --line:#e3e6ea; --accent:#0b6bcb; --bg:#fbfbfc; }
-* { box-sizing:border-box; }
-body { margin:0; font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--ink); background:var(--bg); }
-main { max-width:760px; margin:0 auto; padding:56px 24px 80px; }
-h1 { font-size:2.1rem; line-height:1.2; margin:0 0 12px; letter-spacing:-0.01em; }
-h2 { font-size:1.15rem; margin:48px 0 12px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); }
-p.lead { font-size:1.2rem; color:var(--muted); margin:0 0 24px; }
-a { color:var(--accent); }
-.cta { display:inline-block; background:var(--accent); color:#fff; padding:10px 18px; border-radius:8px; text-decoration:none; font-weight:600; }
-.offers { display:grid; gap:14px; }
-.offer { border:1px solid var(--line); border-radius:10px; padding:16px 18px; background:#fff; }
-.offer b { display:block; margin-bottom:4px; }
-.offer .price { color:var(--muted); font-size:.95rem; }
-ul { padding-left:20px; }
-li { margin:6px 0; }
-.stack { color:var(--muted); font-size:.95rem; }
-footer { margin-top:56px; border-top:1px solid var(--line); padding-top:20px; color:var(--muted); font-size:.95rem; }
+  :root { --ink:#1b1f24; --muted:#5b6470; --line:#e3e6ea; --accent:#0b6bcb; --bg:#fbfbfc; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--ink); background:var(--bg); }
+  main { max-width:760px; margin:0 auto; padding:56px 24px 80px; }
+  h1 { font-size:2.1rem; line-height:1.2; margin:0 0 12px; letter-spacing:-0.01em; }
+  h2 { font-size:1.15rem; margin:48px 0 12px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); }
+  p.lead { font-size:1.2rem; color:var(--muted); margin:0 0 24px; }
+  a { color:var(--accent); }
+  .cta { display:inline-block; background:var(--accent); color:#fff; padding:10px 18px; border-radius:8px; text-decoration:none; font-weight:600; }
+  .offers { display:grid; gap:14px; }
+  .offer { border:1px solid var(--line); border-radius:10px; padding:16px 18px; background:#fff; }
+  .offer b { display:block; margin-bottom:4px; }
+  .offer .price { color:var(--muted); font-size:.95rem; }
+  ul { padding-left:20px; }
+  li { margin:6px 0; }
+  .stack { color:var(--muted); font-size:.95rem; }
+  footer { margin-top:56px; border-top:1px solid var(--line); padding-top:20px; color:var(--muted); font-size:.95rem; }
 </style>
 </head>
 <body>
 <main>
-<h1>I make .NET backends reliable.</h1>
-<p class="lead">Event-driven systems, Kafka, outbox, idempotency, on AWS and PostgreSQL. Senior backend engineer, ex-Thoughtworks. Part-time, during your afternoons (12:00–17:00 CET).</p>
-<a class="cta" href="mailto:hungduong150698@gmail.com?subject=.NET%20backend%20help">Email me</a>
+  <h1>I make .NET backends reliable.</h1>
+  <p class="lead">Event-driven systems, Kafka, outbox, idempotency, on AWS and PostgreSQL. Senior backend engineer, ex-Thoughtworks. Part-time, during your afternoons (12:00–17:00 CET).</p>
+  <a class="cta" href="mailto:hungduong150698@gmail.com?subject=.NET%20backend%20help">Email me</a>
 
-<h2>What I can do for you</h2>
-<div class="offers">
-<div class="offer"><b>Message-processing reliability review</b>I read your .NET and message-broker code and send a written report: where messages can be lost or duplicated, retry and ordering risks, and the fixes in priority order.<div class="price">Fixed price €450 · about one week</div></div>
-<div class="offer"><b>Fix sprint</b>I implement the most important fixes, with tests, in your codebase and your workflow.<div class="price">€40/hour · typically 20–40 hours</div></div>
-<div class="offer"><b>Part-time backend capacity</b>An extra senior .NET developer for 15–20 hours a week, without hiring.<div class="price">€40/hour · monthly</div></div>
-</div>
+  <h2>What I can do for you</h2>
+  <div class="offers">
+    <div class="offer"><b>Message-processing reliability review</b>I read your .NET and message-broker code and send a written report: where messages can be lost or duplicated, retry and ordering risks, and the fixes in priority order.<div class="price">Fixed price €450 · about one week</div></div>
+    <div class="offer"><b>Fix sprint</b>I implement the most important fixes, with tests, in your codebase and your workflow.<div class="price">€40/hour · typically 20–40 hours</div></div>
+    <div class="offer"><b>Part-time backend capacity</b>An extra senior .NET developer for 15–20 hours a week, without hiring.<div class="price">€40/hour · monthly</div></div>
+  </div>
 
-<h2>Selected work</h2>
-<ul>
-<li><b>Refund fraud detection</b> (Thoughtworks, Australian energy retailer): led a 5-person backend team; .NET microservices consume CRM events through Kafka, score them in a recoverable three-step pipeline and send decisions back. Automated about 2 FTE of manual review.</li>
-<li><b>Car booking &amp; cancellation</b> (Ascenda, travel/loyalty platform): event-driven, fully traceable transaction model with a state machine for booking states; improved the flight payment error rate.</li>
-<li><b>Event-sourced claims platform</b> (current role, Dutch product company): aggregates, projections, asynchronous message handling, and data-lifecycle tooling for a growing event store.</li>
-<li><b>Monolith to microservices</b> (Ansarada, Australian SaaS): moved a .NET Framework monolith towards microservices; freemium signup and trial-to-paid flow on event-driven services.</li>
-</ul>
-<p class="stack">C# · .NET · ASP.NET Core · Kafka · AWS (ECS, Lambda, MSK, EKS) · PostgreSQL · Marten · Docker · Kubernetes · Testcontainers</p>
+  <h2>Open-source example</h2>
+  <p><a href="https://github.com/HungGithubUser/reliable-orders"><b>reliable-orders</b></a>: a small .NET order service that shows the patterns I bring to client systems: transactional outbox, idempotent Kafka consumers, optimistic concurrency and a dead-letter path, each covered by tests against real PostgreSQL and Kafka.</p>
 
-<h2>How I work</h2>
-<ul>
-<li>Live overlap with your afternoon, plus clear written updates every day I work.</li>
-<li>Tests for what I change; small, reviewable pull requests.</li>
-<li>Start with a small paid trial task, so you can judge the quality before committing.</li>
-</ul>
+  <h2>Selected work</h2>
+  <ul>
+    <li><b>Refund fraud detection</b> (Thoughtworks, Australian energy retailer): led a 5-person backend team; .NET microservices consume CRM events through Kafka, score them in a recoverable three-step pipeline and send decisions back. Automated about 2 FTE of manual review.</li>
+    <li><b>Car booking &amp; cancellation</b> (Ascenda, travel/loyalty platform): event-driven, fully traceable transaction model with a state machine for booking states; improved the flight payment error rate.</li>
+    <li><b>Event-sourced claims platform</b> (current role, Dutch product company): aggregates, projections, asynchronous message handling, and data-lifecycle tooling for a growing event store.</li>
+    <li><b>Monolith to microservices</b> (Ansarada, Australian SaaS): moved a .NET Framework monolith towards microservices; freemium signup and trial-to-paid flow on event-driven services.</li>
+  </ul>
+  <p class="stack">C# · .NET · ASP.NET Core · Kafka · AWS (ECS, Lambda, MSK, EKS) · PostgreSQL · Marten · Docker · Kubernetes · Testcontainers</p>
 
-<footer>
-Duong Quang Hung · Ho Chi Minh City, Vietnam (UTC+7) · <a href="mailto:hungduong150698@gmail.com">hungduong150698@gmail.com</a>
-</footer>
+  <h2>How I work</h2>
+  <ul>
+    <li>Live overlap with your afternoon, plus clear written updates every day I work.</li>
+    <li>Tests for what I change; small, reviewable pull requests.</li>
+    <li>Start with a small paid trial task, so you can judge the quality before committing.</li>
+  </ul>
+
+  <footer>
+    Duong Quang Hung · Ho Chi Minh City, Vietnam (UTC+7) · <a href="mailto:hungduong150698@gmail.com">hungduong150698@gmail.com</a>
+  </footer>
 </main>
 </body>
 </html>
