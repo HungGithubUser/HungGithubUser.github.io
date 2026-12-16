@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hunggithubuser.github.io/reliable-backend/sitemap.xml
